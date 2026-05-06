@@ -1,0 +1,107 @@
+@import url('https://fonts.googleapis.com/css2?family=Epilogue:wght@700;800;900&family=Noto+Serif:wght@400;700&family=Space+Grotesk:wght@600&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Epilogue", sans-serif;
+  --font-serif: "Noto Serif", serif;
+  --font-mono: "Space Grotesk", sans-serif;
+
+  /* Custom Color Palette */
+  --color-primary: #2a0002;
+  --color-primary-container: #4a0e0e;
+  --color-on-primary: #ffffff;
+  --color-secondary: #5f5e5e;
+  --color-tertiary: #170e00;
+  --color-background: #fff8f7;
+  --color-surface: #fff8f7;
+  --color-on-surface: #221a19;
+  --color-outline: #877270;
+  --color-outline-variant: #dac1bf;
+  
+  --color-surface-container-low: #fff0ef;
+  --color-surface-container: #faeae9;
+  --color-surface-container-high: #f5e5e3;
+  --color-surface-container-highest: #efdfdd;
+
+  --color-primary-fixed: #ffdad7;
+  --color-primary-fixed-dim: #ffb3ad;
+  --color-on-primary-fixed-variant: #77302d;
+
+  /* Spacing & Utilities */
+  --spacing-gutter: 24px;
+  --spacing-margin: 64px;
+  --spacing-section-gap: 128px;
+}
+
+@utility font-display-xl {
+  font-family: var(--font-display);
+  font-size: 96px;
+  line-height: 90%;
+  letter-spacing: -0.04em;
+  font-weight: 800;
+}
+
+@utility font-headline-lg {
+  font-family: var(--font-display);
+  font-size: 48px;
+  line-height: 110%;
+  letter-spacing: -0.02em;
+  font-weight: 700;
+}
+
+@utility font-headline-md {
+  font-family: var(--font-display);
+  font-size: 32px;
+  line-height: 120%;
+  font-weight: 700;
+}
+
+@utility font-body-lg {
+  font-family: var(--font-serif);
+  font-size: 18px;
+  line-height: 160%;
+  font-weight: 400;
+}
+
+@utility font-body-md {
+  font-family: var(--font-serif);
+  font-size: 16px;
+  line-height: 150%;
+  font-weight: 400;
+}
+
+@utility font-label-caps {
+  font-family: var(--font-mono);
+  font-size: 12px;
+  line-height: 100%;
+  letter-spacing: 0.15em;
+  font-weight: 600;
+  text-transform: uppercase;
+}
+
+.ia-pattern {
+  background-image: radial-gradient(circle at 2px 2px, #877270 0.5px, transparent 0);
+  background-size: 32px 32px;
+  background-attachment: fixed;
+}
+
+.ia-cross {
+  position: relative;
+}
+
+.ia-cross::before {
+  content: '+';
+  position: absolute;
+  font-family: 'Space Grotesk';
+  color: #954742;
+  opacity: 0.3;
+  left: -10px;
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
